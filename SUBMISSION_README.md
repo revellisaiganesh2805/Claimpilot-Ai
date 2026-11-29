@@ -1,6 +1,6 @@
 # ClaimPilot AI — Automated Claims Adjudication System
 
-This is the final submission for the Plum Assignment. **ClaimPilot AI** is a deterministic, AI-assisted claims adjudication system that processes medical documents, extracts structured data, and evaluates claims against a defined insurance policy to provide an instant `APPROVED`, `PARTIAL`, `MANUAL_REVIEW`, or `REJECTED` decision.
+**ClaimPilot AI** is a deterministic, AI-assisted claims adjudication system that processes medical documents, extracts structured data, and evaluates claims against a defined insurance policy to provide an instant `APPROVED`, `PARTIAL`, `MANUAL_REVIEW`, or `REJECTED` decision.
 
 ## 🚀 Tech Stack
 - **Backend:** FastAPI, Python 3.12, SQLite (via SQLAlchemy & Alembic)

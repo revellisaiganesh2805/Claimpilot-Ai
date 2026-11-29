@@ -1,11 +1,11 @@
-# ClaimPilot AI — Final Submission & Technical Documentation
+# ClaimPilot AI — Technical Architecture & System Documentation
 
-**Candidate Name:** Revelli Sai Ganesh
+**Author:** Revelli Sai Ganesh
 **Date:** June 5, 2026
 
 ---
 
-## Deliverable Links
+## Project Links
 
 ### 1. GitHub Repository
 https://github.com/revellisaiganesh2805/Claimpilot-Ai
@@ -14,14 +14,6 @@ https://github.com/revellisaiganesh2805/Claimpilot-Ai
 ### 2. Deployed Application
 **Frontend:** https://claimagent-ai-frontend.vercel.app/
 **Backend API:** https://claimagent-ai.onrender.com
-
-
-### 3. Project Source Code (Google Drive)
-https://drive.google.com/drive/folders/1S9HYYGdCu4tB1i4ARjAX4POdfjcg27lU?usp=sharing
-
-
-### 4. Demo Video (drive link)
-https://drive.google.com/drive/folders/1Ym6RPt53WBTcjxmfcHvLbZ3o5TFeL_Bd?usp=sharing
 
 ---
 

@@ -13,15 +13,7 @@ https://github.com/revellisaiganesh2805/Claimpilot-Ai
 https://claimagent-ai-frontend.vercel.app/
 *(Backend API is hosted at: https://claimagent-ai.onrender.com)*
 
-### 3. Project Source Code Link (Google Drive)
-https://drive.google.com/drive/folders/1Ym6RPt53WBTcjxmfcHvLbZ3o5TFeL_Bd?usp=sharing
-*(Ensure the sharing permission is set to "Anyone with the link can view")*
-
-### 4. Demo Video Link (YouTube)
-[Paste your YouTube video link here]
-*(Ensure the video visibility is set to "Public" or "Unlisted", NOT "Private")*
-
-### 5. Additional Deliverables
+### 3. Deliverables
 - **Technical Documentation:** Included in the GitHub repository (`DOCUMENTATION.md`)
 - **System Architecture & Logic Flow:** Included in the GitHub repository (`SUBMISSION_README.md`)
 
